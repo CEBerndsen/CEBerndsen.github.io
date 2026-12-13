@@ -1,0 +1,12 @@
+title: Berndsen Lab
+description: Biochemistry, Structural Biology, and Education at James Madison University
+theme: minima
+
+header_pages:
+  - research.md
+  - teaching.md
+  - about.md
+
+# Optional: add your email or links when ready
+# email: your-email@jmu.edu
+github_username: CEBerndsen

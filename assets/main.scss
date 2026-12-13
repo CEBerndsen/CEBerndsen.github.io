@@ -1,0 +1,57 @@
+---
+---
+
+@import "minima";
+
+// JMU Purple & Gold accents
+$jmu-purple: #450084;
+$jmu-purple-dark: #2e0059;
+$jmu-gold: #cbb677;
+
+.site-header {
+  background-color: $jmu-purple;
+  border-top: none;
+  border-bottom: 4px solid $jmu-gold;
+}
+
+.site-title,
+.site-title:visited {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.site-nav .page-link {
+  color: #f4effa;
+}
+
+.site-nav .page-link:hover {
+  color: $jmu-gold;
+  text-decoration: none;
+}
+
+@media screen and (max-width: 600px) {
+  .site-nav {
+    background-color: $jmu-purple;
+    border-color: $jmu-gold;
+  }
+
+  .site-nav .menu-icon > svg {
+    fill: #ffffff;
+  }
+}
+
+h1, h2 {
+  color: $jmu-purple;
+}
+
+a {
+  color: $jmu-purple;
+}
+
+a:visited {
+  color: $jmu-purple-dark;
+}
+
+a:hover {
+  color: $jmu-purple-dark;
+}
