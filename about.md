@@ -13,6 +13,7 @@ permalink: /about.html
 - **B.S.:** Biochemistry, Roanoke College, Roanoke, VA (2003)
 
 ### Honors and Awards
+- 2025 JMU College of Science and Mathematics Outstanding Faculty award
 - Ruth L. Kirschstein National Research Service Award
 - American Heart Association Pre-Doctoral Fellow
 
