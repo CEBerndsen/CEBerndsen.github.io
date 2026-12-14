@@ -12,7 +12,14 @@ For a complete list of publications, see [Google Scholar](https://scholar.google
 
 ## Malate Dehydrogenase Structure, Dynamics, and Metabolons
 
+![Model of the human citrate synthase-malate dehydrogenase 2 metabolon from Kayll, et al. (2026)](images/mdh2_cs_metabolon.jpg){: style="display: block; margin: 0 auto; max-width: 480px;" }
+*Model of the human citrate synthase–malate dehydrogenase 2 metabolon from Kayll, et al. (2026).*
+
 Our work on malate dehydrogenases (MDHs) examines how conserved structural elements, flexible active-site loops, and quaternary assemblies control substrate binding, catalysis, and stability across bacterial, plant, and human isoforms. We use kinetic assays, small-angle X-ray scattering (SAXS), and molecular dynamics simulations to compare homologous MDHs and map transient protein–protein interactions, such as in the human citrate synthase–malate dehydrogenase 2 (hCS–hMDH2) metabolon in the citric acid cycle. Through collaborations with the Malate Dehydrogenase CUREs Community (MCC), this work also connects undergraduate researchers directly to open questions in enzyme evolution and function.
+
+
+
+
 
 ### Recent Publications
 - Kayll AJ, Rupakheti U, St John R, Rementeria G, Provost JJ, Berndsen CE. (2026). **Molecular architecture of the human citrate synthase-malate dehydrogenase 2 metabolon.** *Acta Crystallographica Section D, Structural Biology*. doi: [10.1107/S2059798326005802](https://doi.org/10.1107/S2059798326005802) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42323719/)

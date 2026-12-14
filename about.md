@@ -29,7 +29,33 @@ If you are a JMU student interested in joining the lab, please contact Dr. Bernd
 
 ## Techniques & Equipment
 
-*(List of biochemical, biophysical, and computational approaches and lab equipment images coming soon.)*
+Our lab uses a range of biochemical, biophysical, and computational approaches to study protein structure and function, including:
+
+- **ÄKTA start** — Protein purification via fast protein liquid chromatography (FPLC)
+- **BioTek Eon Plate Reader** — UV-Vis microplate spectrophotometry for enzyme kinetics and biochemical assays
+- **Bio-Rad CFX Duet** — Differential scanning fluorimetry (DSF) thermal shift assays and RT-PCR
+- **Refeyn MP2 with MassFluidix HC** — Mass photometry for single-molecule mass determination and oligomeric state analysis
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1.5em 0;">
+  <div>
+    <img src="images/akta_start.jpg" alt="AKTA start protein purification systems" style="width: 100%; border-radius: 6px;">
+    <p style="font-size: 0.9em; text-align: center;"><em>ÄKTA start systems for protein purification</em></p>
+  </div>
+  <div>
+    <img src="images/eon_platereader.jpg" alt="Eon microplate reader" style="width: 100%; border-radius: 6px;">
+    <p style="font-size: 0.9em; text-align: center;"><em>Eon plate reader</em></p>
+  </div>
+  <div>
+    <img src="images/cfx_duet.jpg" alt="Bio-Rad CFX Duet system" style="width: 100%; border-radius: 6px;">
+    <p style="font-size: 0.9em; text-align: center;"><em>Bio-Rad CFX Duet for DSF assays and RT-PCR</em></p>
+  </div>
+  <div>
+    <img src="images/refeyn_mp2.jpg" alt="Refeyn MP2 with MassFluidix HC fluidics" style="width: 100%; border-radius: 6px;">
+    <p style="font-size: 0.9em; text-align: center;"><em>Refeyn MP2 with fluidics for protein mass determination</em></p>
+  </div>
+</div>
+
+For a complete list of instrumentation available in the department, see the [JMU Chemistry & Biochemistry Instrumentation page](https://www.jmu.edu/chemistry/instrumentation/index.shtml).
 
 ---
 
